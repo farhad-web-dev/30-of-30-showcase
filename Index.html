@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>30 of 30 Showcase</title>
+  <style>
+    :root {
+      --bg: #070a12;
+      --card: #0e1424;
+      --card-2: #131c31;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --border: rgba(255, 255, 255, 0.09);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #13203d 0%, var(--bg) 65%);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 20px 14px 48px;
+    }
+
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.4);
+      color: #86efac;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.2;
+      letter-spacing: -0.4px;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .stat {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .stat-label {
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      color: #04101c;
+      border-color: var(--accent);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .project-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .proj-title {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .proj-tag {
+      font-size: 0.72rem;
+      color: #7dd3fc;
+      background: rgba(56, 189, 248, 0.14);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .proj-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .next-box {
+      background: var(--card);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .next-box h2 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .next-box p {
+      font-size: 0.86rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="badge">30 / 30 MILESTONE COMPLETED</div>
+      <h1>30 of 30 Showcase</h1>
+      <p>Every build shipped through skill, consistency, and discipline—turning raw ideas into finished projects.</p>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num">30</div>
+          <div class="stat-label">Projects Built</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Target Hit</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2026</div>
+          <div class="stat-label">Milestone Year</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="controls" id="filters">
+      <button class="filter-btn active" data-type="all" type="button">All</button>
+      <button class="filter-btn" data-type="web" type="button">Web & UI</button>
+      <button class="filter-btn" data-type="interactive" type="button">Audio & Canvas</button>
+      <button class="filter-btn" data-type="game" type="button">Games & Servers</button>
+    </div>
+
+    <section class="grid" id="projectList"></section>
+
+    <section class="next-box">
+      <h2>Next Chapter</h2>
+      <p>30 builds is the proof of consistency—next comes sharper craft, bigger impact, and unstoppable execution.</p>
+    </section>
+  </div>
+
+  <script>
+    const featuredProjects = [
+      {
+        num: "#27",
+        name: "CyberAudio System",
+        type: "interactive",
+        tag: "Web Audio",
+        desc: "Synth FX pad grid with frequency/waveform visualizers, file audio, mic input, and ambient pulse."
+      },
+      {
+        num: "#28",
+        name: "Sound Box",
+        type: "interactive",
+        tag: "Synthesizer",
+        desc: "Instant touch soundboard with volume and pitch controls plus a toggleable beat loop."
+      },
+      {
+        num: "#29",
+        name: "Neon Studio",
+        type: "interactive",
+        tag: "Canvas",
+        desc: "Glowing neon drawing canvas with color swatches, size/glow sliders, mirror mode, and PNG export."
+      },
+      {
+        num: "Core",
+        name: "Developer Portfolio",
+        type: "web",
+        tag: "Portfolio",
+        desc: "Personal showcase presenting web builds, experiments, and live deployments."
+      },
+      {
+        num: "Core",
+        name: "Horror JS & Shopping Templates",
+        type: "game",
+        tag: "Interactive",
+        desc: "Browser interactive experiences and storefront layouts built from scratch."
+      },
+      {
+        num: "#30",
+        name: "30 of 30 Showcase",
+        type: "web",
+        tag: "Finale",
+        desc: "The closing milestone hub marking completion of the 30-project challenge."
+      }
+    ];
+
+    const listEl = document.getElementById("projectList");
+    const filterBtns = document.querySelectorAll(".filter-btn");
+
+    function renderProjects(filter) {
+      const items = filter === "all"
+        ? featuredProjects
+        : featuredProjects.filter((p) => p.type === filter);
+
+      listEl.innerHTML = items.map((p) => `
+        <article class="project-card">
+          <div class="card-top">
+            <span class="proj-title">${p.num} · ${p.name}</span>
+            <span class="proj-tag">${p.tag}</span>
+          </div>
+          <p class="proj-desc">${p.desc}</p>
+        </article>
+      `).join("");
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderProjects(btn.dataset.type);
+      });
+    });
+
+    renderProjects("all");
+  </script>
+</body>
+</html>
